@@ -27,17 +27,17 @@ Claude Code에서 Claude 사용량을 화면에 늘 띄워 두는 mod입니다.
 Claude Code 터미널 세션의 프롬프트에서:
 
 ```
-/plugin install usage-bar --marketplace <owner>/<repo>
+/plugin install usage-bar --marketplace ohdonghyun35-code/claude-usage-bar
 ```
 
 셸에서:
 
 ```bash
-claude plugin install usage-bar --marketplace <owner>/<repo>
+claude plugin install usage-bar --marketplace ohdonghyun35-code/claude-usage-bar
 ```
 
 `Add marketplace?`에는 `y`, 범위는 user를 고르면 이후 모든 세션에서 켜집니다.
-데스크톱 앱에서는 프롬프트 옆 + → Plugins → Add marketplace에 `<owner>/<repo>`를 넣고 Add plugin.
+데스크톱 앱에서는 프롬프트 옆 + → Plugins → Add marketplace에 `ohdonghyun35-code/claude-usage-bar`를 넣고 Add plugin.
 
 ## 라이선스
 

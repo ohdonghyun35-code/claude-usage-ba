@@ -1,5 +1,5 @@
 {
   "name": "claude-usage-bar",
-  "owner": { "name": "usage-bar" },
+  "owner": { "name": "ohdonghyun35-code" },
   "plugins": [{ "name": "usage-bar", "source": "./" }]
 }
